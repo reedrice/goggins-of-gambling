@@ -3,7 +3,7 @@
   "league": "nfl",
   "query_date": "2026-12-06",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-  "fetched_at": "2026-12-06T17:06:20.090Z",
+  "fetched_at": "2026-12-07T04:27:29.067Z",
   "events": [
     {
       "id": "401873098",
@@ -12,19 +12,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 1:00 PM EST",
-          "shortDetail": "12/6 - 1:00 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -33,15 +30,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 1:00 PM EST",
-              "shortDetail": "12/6 - 1:00 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -49,7 +46,29 @@
             {
               "id": "1",
               "homeAway": "home",
-              "score": "0",
+              "score": "12",
+              "linescores": [
+                {
+                  "value": 2,
+                  "displayValue": "2",
+                  "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "1",
                 "abbreviation": "ATL",
@@ -62,7 +81,29 @@
             {
               "id": "8",
               "homeAway": "away",
-              "score": "0",
+              "score": "20",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 6,
+                  "displayValue": "6",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "8",
                 "abbreviation": "DET",
@@ -76,91 +117,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "ATL",
-          "player": "Jack Strand",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "ATL",
-          "player": "Cameron Williams",
-          "position": "OL",
-          "status": "Out"
-        },
-        {
-          "team": "ATL",
-          "player": "Robert Longerbeam",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "ATL",
-          "player": "Jahan Dotson",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "ATL",
-          "player": "Darren Hall",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "DET",
-          "player": "Nick Whiteside",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "DET",
-          "player": "Ennis Rakestraw Jr.",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "DET",
-          "player": "Derrick Moore",
-          "position": "DE",
-          "status": "Out"
-        },
-        {
-          "team": "DET",
-          "player": "Keith Abney II",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "DET",
-          "player": "Malcolm Rodriguez",
-          "position": "LB",
-          "status": "Injured Reserve"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "DET -6.5",
-          "spread": 6.5,
-          "total": 54.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873098",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873100",
@@ -169,19 +142,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 1:00 PM EST",
-          "shortDetail": "12/6 - 1:00 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -190,15 +160,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 1:00 PM EST",
-              "shortDetail": "12/6 - 1:00 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -206,7 +176,29 @@
             {
               "id": "3",
               "homeAway": "home",
-              "score": "0",
+              "score": "27",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "3",
                 "abbreviation": "CHI",
@@ -219,7 +211,29 @@
             {
               "id": "30",
               "homeAway": "away",
-              "score": "0",
+              "score": "9",
+              "linescores": [
+                {
+                  "value": 6,
+                  "displayValue": "6",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "30",
                 "abbreviation": "JAX",
@@ -233,91 +247,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "CHI",
-          "player": "Kyler Gordon",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "CHI",
-          "player": "Case Keenum",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "CHI",
-          "player": "Colston Loveland",
-          "position": "TE",
-          "status": "Out"
-        },
-        {
-          "team": "CHI",
-          "player": "Jayden Loving",
-          "position": "DT",
-          "status": "Out"
-        },
-        {
-          "team": "CHI",
-          "player": "Jordan McFadden",
-          "position": "G",
-          "status": "Out"
-        },
-        {
-          "team": "JAX",
-          "player": "Albert Regis",
-          "position": "DT",
-          "status": "Out"
-        },
-        {
-          "team": "JAX",
-          "player": "Brenton Strange",
-          "position": "TE",
-          "status": "Out"
-        },
-        {
-          "team": "JAX",
-          "player": "Bhayshul Tuten",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "JAX",
-          "player": "Parker Washington",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "JAX",
-          "player": "Jalen Huskey",
-          "position": "S",
-          "status": "Out"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "CHI -3",
-          "spread": -3,
-          "total": 42.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873100",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873097",
@@ -326,19 +272,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 1:00 PM EST",
-          "shortDetail": "12/6 - 1:00 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -347,15 +290,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 1:00 PM EST",
-              "shortDetail": "12/6 - 1:00 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -363,7 +306,29 @@
             {
               "id": "5",
               "homeAway": "home",
-              "score": "0",
+              "score": "27",
+              "linescores": [
+                {
+                  "value": 14,
+                  "displayValue": "14",
+                  "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 3
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "5",
                 "abbreviation": "CLE",
@@ -376,7 +341,29 @@
             {
               "id": "4",
               "homeAway": "away",
-              "score": "0",
+              "score": "10",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "4",
                 "abbreviation": "CIN",
@@ -390,91 +377,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "CLE",
-          "player": "Malachi Corley",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "CLE",
-          "player": "Taylen Green",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "CLE",
-          "player": "Jimmy Horn Jr.",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "CLE",
-          "player": "Noah Igbinoghene",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "CLE",
-          "player": "Justin Jefferson",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "CIN",
-          "player": "Tee Higgins",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "CIN",
-          "player": "Connor Lew",
-          "position": "C",
-          "status": "Out"
-        },
-        {
-          "team": "CIN",
-          "player": "Brian Parker II",
-          "position": "OT",
-          "status": "Out"
-        },
-        {
-          "team": "CIN",
-          "player": "Landon Robinson",
-          "position": "DT",
-          "status": "Out"
-        },
-        {
-          "team": "CIN",
-          "player": "Jalen Davis",
-          "position": "CB",
-          "status": "Out"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "CIN -7",
-          "spread": 7,
-          "total": 39.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873097",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873102",
@@ -483,19 +402,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 1:00 PM EST",
-          "shortDetail": "12/6 - 1:00 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -504,15 +420,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 1:00 PM EST",
-              "shortDetail": "12/6 - 1:00 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -520,7 +436,29 @@
             {
               "id": "10",
               "homeAway": "home",
-              "score": "0",
+              "score": "27",
+              "linescores": [
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "10",
                 "abbreviation": "TEN",
@@ -533,7 +471,29 @@
             {
               "id": "28",
               "homeAway": "away",
-              "score": "0",
+              "score": "20",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "28",
                 "abbreviation": "WSH",
@@ -547,91 +507,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "TEN",
-          "player": "John Franklin-Myers",
-          "position": "DE",
-          "status": "Out"
-        },
-        {
-          "team": "TEN",
-          "player": "Terrell Burgess",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "TEN",
-          "player": "Alontae Taylor",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "TEN",
-          "player": "Chandler Zavala",
-          "position": "G",
-          "status": "Out"
-        },
-        {
-          "team": "TEN",
-          "player": "Dan Moore Jr.",
-          "position": "OT",
-          "status": "Out"
-        },
-        {
-          "team": "WSH",
-          "player": "Antonio Williams",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "WSH",
-          "player": "Amik Robertson",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "WSH",
-          "player": "Tanoa Togiai",
-          "position": "G",
-          "status": "Out"
-        },
-        {
-          "team": "WSH",
-          "player": "Athan Kaliakmanis",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "WSH",
-          "player": "Luke McCaffrey",
-          "position": "WR",
-          "status": "Out"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "WSH -3.5",
-          "spread": 3.5,
-          "total": 42.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873102",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873099",
@@ -640,19 +532,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 1:00 PM EST",
-          "shortDetail": "12/6 - 1:00 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -661,15 +550,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 1:00 PM EST",
-              "shortDetail": "12/6 - 1:00 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -677,7 +566,29 @@
             {
               "id": "18",
               "homeAway": "home",
-              "score": "0",
+              "score": "20",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "18",
                 "abbreviation": "NO",
@@ -690,7 +601,29 @@
             {
               "id": "9",
               "homeAway": "away",
-              "score": "0",
+              "score": "33",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 17,
+                  "displayValue": "17",
+                  "period": 3
+                },
+                {
+                  "value": 6,
+                  "displayValue": "6",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "9",
                 "abbreviation": "GB",
@@ -704,91 +637,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "NO",
-          "player": "Quincy Riley",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "NO",
-          "player": "Nathan Shepherd",
-          "position": "DT",
-          "status": "Out"
-        },
-        {
-          "team": "NO",
-          "player": "Tyler Shough",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "NO",
-          "player": "Easton Kilty",
-          "position": "OT",
-          "status": "Out"
-        },
-        {
-          "team": "NO",
-          "player": "Asim Richards",
-          "position": "OT",
-          "status": "Out"
-        },
-        {
-          "team": "GB",
-          "player": "Kevin Zeitler",
-          "position": "G",
-          "status": "Out"
-        },
-        {
-          "team": "GB",
-          "player": "Jordon Riley",
-          "position": "DT",
-          "status": "Out"
-        },
-        {
-          "team": "GB",
-          "player": "Benjamin St-Juste",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "GB",
-          "player": "Donovan Jennings",
-          "position": "G",
-          "status": "Out"
-        },
-        {
-          "team": "GB",
-          "player": "MarShawn Lloyd",
-          "position": "RB",
-          "status": "Out"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "GB -6.5",
-          "spread": 6.5,
-          "total": 44.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873099",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873095",
@@ -797,19 +662,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 1:00 PM EST",
-          "shortDetail": "12/6 - 1:00 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -818,15 +680,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 1:00 PM EST",
-              "shortDetail": "12/6 - 1:00 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -834,7 +696,29 @@
             {
               "id": "19",
               "homeAway": "home",
-              "score": "0",
+              "score": "23",
+              "linescores": [
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 1
+                },
+                {
+                  "value": 6,
+                  "displayValue": "6",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "19",
                 "abbreviation": "NYG",
@@ -847,7 +731,29 @@
             {
               "id": "25",
               "homeAway": "away",
-              "score": "0",
+              "score": "33",
+              "linescores": [
+                {
+                  "value": 6,
+                  "displayValue": "6",
+                  "period": 1
+                },
+                {
+                  "value": 14,
+                  "displayValue": "14",
+                  "period": 2
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 3
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "25",
                 "abbreviation": "SF",
@@ -861,91 +767,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "NYG",
-          "player": "Cam Skattebo",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "NYG",
-          "player": "Tavierre Thomas",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "NYG",
-          "player": "Theo Johnson",
-          "position": "TE",
-          "status": "Out"
-        },
-        {
-          "team": "NYG",
-          "player": "Francis Mauigoa",
-          "position": "OT",
-          "status": "Out"
-        },
-        {
-          "team": "NYG",
-          "player": "J.C. Davis",
-          "position": "OT",
-          "status": "Out"
-        },
-        {
-          "team": "SF",
-          "player": "Kurtis Rourke",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "SF",
-          "player": "Deebo Samuel Sr.",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "SF",
-          "player": "Khalid Kareem",
-          "position": "DE",
-          "status": "Out"
-        },
-        {
-          "team": "SF",
-          "player": "Ephesians Prysock",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "SF",
-          "player": "Dominick Puni",
-          "position": "G",
-          "status": "Out"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "SF -7.5",
-          "spread": 7.5,
-          "total": 47.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873095",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873101",
@@ -954,19 +792,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 1:00 PM EST",
-          "shortDetail": "12/6 - 1:00 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -975,15 +810,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 1:00 PM EST",
-              "shortDetail": "12/6 - 1:00 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -991,7 +826,29 @@
             {
               "id": "27",
               "homeAway": "home",
-              "score": "0",
+              "score": "20",
+              "linescores": [
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 1
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "27",
                 "abbreviation": "TB",
@@ -1004,7 +861,29 @@
             {
               "id": "24",
               "homeAway": "away",
-              "score": "0",
+              "score": "12",
+              "linescores": [
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 3
+                },
+                {
+                  "value": 6,
+                  "displayValue": "6",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "24",
                 "abbreviation": "LAC",
@@ -1018,91 +897,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "TB",
-          "player": "Antoine Winfield Jr.",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "TB",
-          "player": "Easton Stick",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "TB",
-          "player": "Elijah Roberts",
-          "position": "DE",
-          "status": "Out"
-        },
-        {
-          "team": "TB",
-          "player": "JJ Roberts",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "TB",
-          "player": "Billy Schrauth",
-          "position": "G",
-          "status": "Out"
-        },
-        {
-          "team": "LAC",
-          "player": "Logan Taylor",
-          "position": "G",
-          "status": "Out"
-        },
-        {
-          "team": "LAC",
-          "player": "Kimani Vidal",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "LAC",
-          "player": "Jaleel McLaughlin",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "LAC",
-          "player": "Derius Davis",
-          "position": "WR",
-          "status": "Out"
-        },
-        {
-          "team": "LAC",
-          "player": "Bud Dupree",
-          "position": "LB",
-          "status": "Out"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "TB -6",
-          "spread": -6,
-          "total": 41.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873101",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873103",
@@ -1111,19 +922,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 4:05 PM EST",
-          "shortDetail": "12/6 - 4:05 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -1132,15 +940,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 4:05 PM EST",
-              "shortDetail": "12/6 - 4:05 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -1148,7 +956,29 @@
             {
               "id": "7",
               "homeAway": "home",
-              "score": "0",
+              "score": "41",
+              "linescores": [
+                {
+                  "value": 6,
+                  "displayValue": "6",
+                  "period": 1
+                },
+                {
+                  "value": 14,
+                  "displayValue": "14",
+                  "period": 2
+                },
+                {
+                  "value": 14,
+                  "displayValue": "14",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "7",
                 "abbreviation": "DEN",
@@ -1161,7 +991,29 @@
             {
               "id": "15",
               "homeAway": "away",
-              "score": "0",
+              "score": "10",
+              "linescores": [
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "15",
                 "abbreviation": "MIA",
@@ -1175,91 +1027,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "DEN",
-          "player": "RJ Harvey",
-          "position": "RB",
-          "status": "Questionable"
-        },
-        {
-          "team": "DEN",
-          "player": "Caleb Lohner",
-          "position": "TE",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "DEN",
-          "player": "Sai'vion Jones",
-          "position": "DE",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "DEN",
-          "player": "Jonah Elliss",
-          "position": "LB",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "DEN",
-          "player": "Eyioma Uwazurike",
-          "position": "DE",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "MIA",
-          "player": "Bradley Pinion",
-          "position": "P",
-          "status": "Out"
-        },
-        {
-          "team": "MIA",
-          "player": "Austin Jackson",
-          "position": "OT",
-          "status": "Out"
-        },
-        {
-          "team": "MIA",
-          "player": "Willie Gay Jr.",
-          "position": "LB",
-          "status": "Questionable"
-        },
-        {
-          "team": "MIA",
-          "player": "JuJu Brents",
-          "position": "CB",
-          "status": "Questionable"
-        },
-        {
-          "team": "MIA",
-          "player": "Zayne Anderson",
-          "position": "S",
-          "status": "Questionable"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "DEN -16.5",
-          "spread": -16.5,
-          "total": 36.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873103",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873104",
@@ -1268,19 +1052,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 4:05 PM EST",
-          "shortDetail": "12/6 - 4:05 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -1289,15 +1070,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 4:05 PM EST",
-              "shortDetail": "12/6 - 4:05 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -1305,7 +1086,29 @@
             {
               "id": "22",
               "homeAway": "home",
-              "score": "0",
+              "score": "39",
+              "linescores": [
+                {
+                  "value": 14,
+                  "displayValue": "14",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 3
+                },
+                {
+                  "value": 12,
+                  "displayValue": "12",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "22",
                 "abbreviation": "ARI",
@@ -1318,7 +1121,29 @@
             {
               "id": "21",
               "homeAway": "away",
-              "score": "0",
+              "score": "38",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 21,
+                  "displayValue": "21",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "21",
                 "abbreviation": "PHI",
@@ -1332,91 +1157,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "ARI",
-          "player": "Zaven Collins",
-          "position": "LB",
-          "status": "Questionable"
-        },
-        {
-          "team": "ARI",
-          "player": "Jeremiyah Love",
-          "position": "RB",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "ARI",
-          "player": "Bam Knight",
-          "position": "RB",
-          "status": "Out"
-        },
-        {
-          "team": "ARI",
-          "player": "Carson Beck",
-          "position": "QB",
-          "status": "Out"
-        },
-        {
-          "team": "ARI",
-          "player": "Max Melton",
-          "position": "CB",
-          "status": "Questionable"
-        },
-        {
-          "team": "PHI",
-          "player": "DeVonta Smith",
-          "position": "WR",
-          "status": "Questionable"
-        },
-        {
-          "team": "PHI",
-          "player": "Tank Bigsby",
-          "position": "RB",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "PHI",
-          "player": "Jonathan Jones",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "PHI",
-          "player": "Marcus Epps",
-          "position": "S",
-          "status": "Out"
-        },
-        {
-          "team": "PHI",
-          "player": "Jalen Hurts",
-          "position": "QB",
-          "status": "Injured Reserve"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "PHI -3.5",
-          "spread": 3.5,
-          "total": 38.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873104",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873106",
@@ -1425,19 +1182,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 4:25 PM EST",
-          "shortDetail": "12/6 - 4:25 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -1446,15 +1200,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 4:25 PM EST",
-              "shortDetail": "12/6 - 4:25 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -1462,7 +1216,29 @@
             {
               "id": "16",
               "homeAway": "home",
-              "score": "0",
+              "score": "30",
+              "linescores": [
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 1
+                },
+                {
+                  "value": 10,
+                  "displayValue": "10",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "16",
                 "abbreviation": "MIN",
@@ -1475,7 +1251,29 @@
             {
               "id": "29",
               "homeAway": "away",
-              "score": "0",
+              "score": "17",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 3
+                },
+                {
+                  "value": 14,
+                  "displayValue": "14",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "29",
                 "abbreviation": "CAR",
@@ -1489,91 +1287,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "MIN",
-          "player": "Jordan Addison",
-          "position": "WR",
-          "status": "Questionable"
-        },
-        {
-          "team": "MIN",
-          "player": "Christian Darrisaw",
-          "position": "OT",
-          "status": "Questionable"
-        },
-        {
-          "team": "MIN",
-          "player": "Isaiah Rodgers",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "MIN",
-          "player": "Blake Cashman",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "MIN",
-          "player": "Myles Price",
-          "position": "WR",
-          "status": "Questionable"
-        },
-        {
-          "team": "CAR",
-          "player": "Rasheed Walker",
-          "position": "OT",
-          "status": "Questionable"
-        },
-        {
-          "team": "CAR",
-          "player": "Monroe Freeling",
-          "position": "OT",
-          "status": "Questionable"
-        },
-        {
-          "team": "CAR",
-          "player": "Bobby Okereke",
-          "position": "LB",
-          "status": "Questionable"
-        },
-        {
-          "team": "CAR",
-          "player": "Feleipe Franks",
-          "position": "TE",
-          "status": "Questionable"
-        },
-        {
-          "team": "CAR",
-          "player": "Xavier Legette",
-          "position": "WR",
-          "status": "Injured Reserve"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "MIN -7",
-          "spread": -7,
-          "total": 44.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873106",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873105",
@@ -1582,19 +1312,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 4:25 PM EST",
-          "shortDetail": "12/6 - 4:25 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -1603,15 +1330,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 4:25 PM EST",
-              "shortDetail": "12/6 - 4:25 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -1619,7 +1346,29 @@
             {
               "id": "17",
               "homeAway": "home",
-              "score": "0",
+              "score": "26",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 13,
+                  "displayValue": "13",
+                  "period": 2
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 3
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "17",
                 "abbreviation": "NE",
@@ -1632,7 +1381,29 @@
             {
               "id": "2",
               "homeAway": "away",
-              "score": "0",
+              "score": "24",
+              "linescores": [
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "2",
                 "abbreviation": "BUF",
@@ -1646,91 +1417,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "NE",
-          "player": "Will Campbell",
-          "position": "OT",
-          "status": "Questionable"
-        },
-        {
-          "team": "NE",
-          "player": "Romeo Doubs",
-          "position": "WR",
-          "status": "Questionable"
-        },
-        {
-          "team": "NE",
-          "player": "Christian Barmore",
-          "position": "DT",
-          "status": "Out"
-        },
-        {
-          "team": "NE",
-          "player": "Carlton Davis III",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "NE",
-          "player": "Christian Elliss",
-          "position": "LB",
-          "status": "Questionable"
-        },
-        {
-          "team": "BUF",
-          "player": "T.J. Sanders",
-          "position": "DT",
-          "status": "Questionable"
-        },
-        {
-          "team": "BUF",
-          "player": "Christian Benford",
-          "position": "CB",
-          "status": "Questionable"
-        },
-        {
-          "team": "BUF",
-          "player": "Joshua Palmer",
-          "position": "WR",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "BUF",
-          "player": "Ar'maj Reed-Adams",
-          "position": "G",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "BUF",
-          "player": "Dorian Strong",
-          "position": "CB",
-          "status": "Out"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "BUF -8.5",
-          "spread": 8.5,
-          "total": 44.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873105",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     },
     {
       "id": "401873107",
@@ -1739,19 +1442,16 @@
       "status": {
         "clock": 0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 4,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 8:20 PM EST",
-          "shortDetail": "12/6 - 8:20 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
-      },
-      "boxscore": {
-        "players": []
       },
       "competitions": [
         {
@@ -1760,15 +1460,15 @@
           "status": {
             "clock": 0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 4,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 8:20 PM EST",
-              "shortDetail": "12/6 - 8:20 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             },
             "isTBDFlex": false
           },
@@ -1776,7 +1476,29 @@
             {
               "id": "23",
               "homeAway": "home",
-              "score": "0",
+              "score": "13",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 2
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 3
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "23",
                 "abbreviation": "PIT",
@@ -1789,7 +1511,29 @@
             {
               "id": "34",
               "homeAway": "away",
-              "score": "0",
+              "score": "10",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                },
+                {
+                  "value": 3,
+                  "displayValue": "3",
+                  "period": 2
+                },
+                {
+                  "value": 7,
+                  "displayValue": "7",
+                  "period": 3
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 4
+                }
+              ],
               "team": {
                 "id": "34",
                 "abbreviation": "HOU",
@@ -1803,91 +1547,23 @@
         }
       ],
       "player_usage": [],
-      "injuries": [
-        {
-          "team": "PIT",
-          "player": "Michael Pittman Jr.",
-          "position": "WR",
-          "status": "Questionable"
-        },
-        {
-          "team": "PIT",
-          "player": "Pat Freiermuth",
-          "position": "TE",
-          "status": "Questionable"
-        },
-        {
-          "team": "PIT",
-          "player": "Jack Sawyer",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "PIT",
-          "player": "Brandin Echols",
-          "position": "CB",
-          "status": "Out"
-        },
-        {
-          "team": "PIT",
-          "player": "DeShon Elliott",
-          "position": "S",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "HOU",
-          "player": "Tank Dell",
-          "position": "WR",
-          "status": "Questionable"
-        },
-        {
-          "team": "HOU",
-          "player": "Marvin Harrison Jr.",
-          "position": "WR",
-          "status": "Questionable"
-        },
-        {
-          "team": "HOU",
-          "player": "Jake Hummel",
-          "position": "LB",
-          "status": "Injured Reserve"
-        },
-        {
-          "team": "HOU",
-          "player": "Jake Hansen",
-          "position": "LB",
-          "status": "Out"
-        },
-        {
-          "team": "HOU",
-          "player": "Nikko Remigio",
-          "position": "WR",
-          "status": "Out"
-        }
-      ],
+      "injuries": [],
       "starters": [],
       "starting_goalies": [],
       "probables": [],
-      "book_lines": [
-        {
-          "provider": "DraftKings",
-          "details": "HOU -2.5",
-          "spread": 2.5,
-          "total": 36.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
-        "injuries": "published_report",
+        "injuries": "unavailable",
         "starters": "unverified",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261206&limit=1000",
-      "fetched_at": "2026-12-06T17:06:20.090Z",
-      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873107",
-      "details_checked_at": "2026-12-06T17:06:20.090Z",
-      "details_available": true
+      "fetched_at": "2026-12-07T04:27:29.067Z",
+      "details_source_url": null,
+      "details_checked_at": null,
+      "details_available": false
     }
   ]
 }

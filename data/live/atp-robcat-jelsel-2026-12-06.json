@@ -4,14 +4,14 @@
  "game": "Robin Catry vs. Jelle Sels",
  "url": "https://polymarket.us/sports/atp/atp-robcat-jelsel-2026-12-06",
  "start_time": "2026-12-06T15:25:00Z",
- "status": "live",
+ "status": "final",
  "game_context": {
   "available": false,
   "source": "ESPN site.api.espn.com",
   "error": "tennis match not uniquely found on ESPN",
-  "fetched_at": "2026-12-06T17:06:42.944Z"
+  "fetched_at": "2026-12-07T04:18:24.935Z"
  },
- "updated": "2026-12-06T17:06:42.824Z",
+ "updated": "2026-12-07T04:18:24.881Z",
  "open_taken_at": "2026-12-06T17:00:07.121Z",
  "thresholds": {
   "big": 10,
@@ -59,11 +59,25 @@
    "reason": "Game info unavailable, can't check why it moved",
    "context": "Game info unavailable, not checked",
    "first_seen": "2026-12-06T17:06:42.824Z",
-   "status": "open",
+   "status": "gone",
    "kalshi": null
   }
  ],
  "alerts": [
+  {
+   "id": "gone:3253407:0:2026-12-06T17:06:42.824Z",
+   "key": "3253407:0",
+   "at": "2026-12-07T04:18:24.881Z",
+   "type": "gone",
+   "tier": "big",
+   "side": "Robin Catry win",
+   "market": "Moneyline",
+   "now_odds": "+456",
+   "now_chance": 18,
+   "edge": 42,
+   "text": "Edge gone: Robin Catry win (Moneyline) is no longer 4+ points cheaper than open.",
+   "url": "https://polymarket.us/sports/atp/atp-robcat-jelsel-2026-12-06"
+  },
   {
    "id": "new_edge:3253407:0:big",
    "key": "3253407:0",
@@ -80,7 +94,8 @@
   }
  ],
  "alert_seen": [
-  "new_edge:3253407:0:big"
+  "new_edge:3253407:0:big",
+  "gone:3253407:0:2026-12-06T17:06:42.824Z"
  ],
  "kalshi_checked": null
 }

@@ -4,33 +4,40 @@
  "game": "SJS Sharks vs. PIT Penguins",
  "url": "https://polymarket.us/sports/nhl/nhl-sj-pit-2026-12-06",
  "start_time": "2026-12-06T20:00:00Z",
- "status": "pregame",
+ "status": "final",
  "game_context": {
   "available": true,
   "source": "ESPN site.api.espn.com",
   "event_id": "401892871",
-  "fetched_at": "2026-12-06T17:06:38.491Z",
-  "game_state": "pre",
-  "espn_status": "STATUS_SCHEDULED",
+  "fetched_at": "2026-12-07T04:18:29.861Z",
+  "game_state": "post",
+  "espn_status": "STATUS_FINAL",
   "period": 0,
   "clock": null,
-  "regulation_secs_left": 3600,
+  "regulation_secs_left": 0,
   "home": {
    "abbr": "PIT",
    "alias": "Penguins",
    "name": "Pittsburgh Penguins",
-   "score": null,
+   "score": 3,
    "id": "16"
   },
   "away": {
    "abbr": "SJ",
    "alias": "Sharks",
    "name": "San Jose Sharks",
-   "score": null,
+   "score": 2,
    "id": "18"
   },
   "possession": null,
   "injuries": [
+   {
+    "team": "PIT",
+    "player": "Hendrix Lapierre",
+    "short": "H. Lapierre",
+    "pos": "C",
+    "status": "Out"
+   },
    {
     "team": "PIT",
     "player": "Elmer Soderblom",
@@ -61,6 +68,13 @@
    },
    {
     "team": "SJ",
+    "player": "Mason Marchment",
+    "short": "M. Marchment",
+    "pos": "LW",
+    "status": "Out"
+   },
+   {
+    "team": "SJ",
     "player": "Igor Chernyshov",
     "short": "I. Chernyshov",
     "pos": "LW",
@@ -85,15 +99,9 @@
   "leaders": [
    {
     "team": "PIT",
-    "player": "Tommy Novak",
-    "short": "T. Novak",
+    "player": "Sidney Crosby",
+    "short": "S. Crosby",
     "pos": "C"
-   },
-   {
-    "team": "PIT",
-    "player": "Erik Karlsson",
-    "short": "E. Karlsson",
-    "pos": "D"
    },
    {
     "team": "PIT",
@@ -102,10 +110,16 @@
     "pos": "C"
    },
    {
-    "team": "SJ",
-    "player": "Macklin Celebrini",
-    "short": "M. Celebrini",
+    "team": "PIT",
+    "player": "Sidney Crosby",
+    "short": "S. Crosby",
     "pos": "C"
+   },
+   {
+    "team": "SJ",
+    "player": "Ivar Stenberg",
+    "short": "I. Stenberg",
+    "pos": "LW"
    },
    {
     "team": "SJ",
@@ -121,7 +135,7 @@
    }
   ]
  },
- "updated": "2026-12-06T17:06:38.257Z",
+ "updated": "2026-12-07T04:18:29.775Z",
  "open_taken_at": "2026-12-06T17:00:02.245Z",
  "thresholds": {
   "big": 10,
@@ -2413,11 +2427,28 @@
    "reason": null,
    "context": "Pregame",
    "first_seen": "2026-12-06T17:06:38.257Z",
-   "status": "open",
+   "status": "gone",
    "kalshi": null
   }
  ],
- "alerts": [],
- "alert_seen": [],
+ "alerts": [
+  {
+   "id": "gone:3272261:0:2026-12-06T17:06:38.257Z",
+   "key": "3272261:0",
+   "at": "2026-12-07T04:18:29.775Z",
+   "type": "gone",
+   "tier": "slight",
+   "side": "Yes: Tommy Novak record at least 1 assists in SJS vs PIT",
+   "market": "Player prop",
+   "now_odds": "+285",
+   "now_chance": 26,
+   "edge": 4,
+   "text": "Edge gone: Yes: Tommy Novak record at least 1 assists in SJS vs PIT (Player prop) is no longer 4+ points cheaper than open.",
+   "url": "https://polymarket.us/sports/nhl/nhl-sj-pit-2026-12-06"
+  }
+ ],
+ "alert_seen": [
+  "gone:3272261:0:2026-12-06T17:06:38.257Z"
+ ],
  "kalshi_checked": null
 }

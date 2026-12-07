@@ -4,14 +4,14 @@
  "game": "Jan Simonsson vs. Karl Friberg",
  "url": "https://polymarket.us/sports/atp/atp-jansim-karfri-2026-12-06",
  "start_time": "2026-12-06T16:00:00Z",
- "status": "live",
+ "status": "final",
  "game_context": {
   "available": false,
   "source": "ESPN site.api.espn.com",
   "error": "tennis match not uniquely found on ESPN",
-  "fetched_at": "2026-12-06T17:06:43.028Z"
+  "fetched_at": "2026-12-07T04:18:24.680Z"
  },
- "updated": "2026-12-06T17:06:42.861Z",
+ "updated": "2026-12-07T04:18:24.644Z",
  "open_taken_at": "2026-12-06T17:00:07.186Z",
  "thresholds": {
   "big": 10,
@@ -59,11 +59,25 @@
    "reason": "Game info unavailable, can't check why it moved",
    "context": "Game info unavailable, not checked",
    "first_seen": "2026-12-06T17:06:42.861Z",
-   "status": "open",
+   "status": "gone",
    "kalshi": null
   }
  ],
  "alerts": [
+  {
+   "id": "gone:3253911:1:2026-12-06T17:06:42.861Z",
+   "key": "3253911:1",
+   "at": "2026-12-07T04:18:24.644Z",
+   "type": "gone",
+   "tier": "big",
+   "side": "Karl Friberg win",
+   "market": "Moneyline",
+   "now_odds": "-300",
+   "now_chance": 75,
+   "edge": 16,
+   "text": "Edge gone: Karl Friberg win (Moneyline) is no longer 4+ points cheaper than open.",
+   "url": "https://polymarket.us/sports/atp/atp-jansim-karfri-2026-12-06"
+  },
   {
    "id": "new_edge:3253911:1:big",
    "key": "3253911:1",
@@ -80,7 +94,8 @@
   }
  ],
  "alert_seen": [
-  "new_edge:3253911:1:big"
+  "new_edge:3253911:1:big",
+  "gone:3253911:1:2026-12-06T17:06:42.861Z"
  ],
  "kalshi_checked": null
 }

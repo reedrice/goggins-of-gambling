@@ -4,12 +4,12 @@
  "game": "Clara Burel vs. Aliona Falei",
  "url": "https://polymarket.us/sports/wta/wta-clabur-alifal-2026-12-06",
  "start_time": "2026-12-06T14:00:00Z",
- "status": "live",
+ "status": "final",
  "game_context": {
   "available": true,
   "source": "ESPN site.api.espn.com",
   "event_id": "186881",
-  "fetched_at": "2026-12-06T17:06:43.998Z",
+  "fetched_at": "2026-12-07T04:18:30.060Z",
   "tennis": true,
   "tennis_match": {
    "id": "186881",
@@ -17,17 +17,17 @@
    "date": "2026-12-06T14:25Z",
    "startDate": "2026-12-06T14:25Z",
    "timeValid": true,
-   "recent": true,
+   "recent": false,
    "status": {
     "period": 3,
     "type": {
-     "id": "2",
-     "name": "STATUS_IN_PROGRESS",
-     "state": "in",
-     "completed": false,
-     "description": "In Progress",
-     "detail": "3rd Set",
-     "shortDetail": "3rd"
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
     }
    },
    "venue": {
@@ -41,7 +41,7 @@
    },
    "notes": [
     {
-     "text": "Aliona Falei (BLR) leads (8) Clara Burel (FRA) 7-6 (7-4) 6-7 (2-7) 1-0",
+     "text": "(8) Clara Burel (FRA) bt Aliona Falei (BLR) 6-7 (4-7) 7-6 (7-2) 6-4",
      "type": "event"
     }
    ],
@@ -55,6 +55,7 @@
      "type": "athlete",
      "order": 2,
      "homeAway": "away",
+     "winner": false,
      "linescores": [
       {
        "value": 7,
@@ -67,7 +68,8 @@
        "winner": false
       },
       {
-       "value": 1
+       "value": 4,
+       "winner": false
       }
      ],
      "athlete": {
@@ -107,6 +109,7 @@
      "type": "athlete",
      "order": 1,
      "homeAway": "home",
+     "winner": true,
      "curatedRank": {
       "current": 8
      },
@@ -122,7 +125,8 @@
        "winner": true
       },
       {
-       "value": 0
+       "value": 6,
+       "winner": true
       }
      ],
      "athlete": {
@@ -173,10 +177,10 @@
    "doubles": false,
    "setTarget": 2
   },
-  "game_state": "in",
-  "espn_status": "STATUS_IN_PROGRESS",
+  "game_state": "post",
+  "espn_status": "STATUS_FINAL",
   "period": 3,
-  "clock": "3rd Set",
+  "clock": "Final",
   "regulation_secs_left": null,
   "away": {
    "abbr": "Aliona Falei",
@@ -188,13 +192,13 @@
    "abbr": "Clara Burel",
    "alias": "Clara Burel",
    "name": "Clara Burel",
-   "score": 1
+   "score": 2
   },
   "injuries": [],
   "in_game_injuries": [],
   "leaders": []
  },
- "updated": "2026-12-06T17:06:43.821Z",
+ "updated": "2026-12-07T04:18:30.023Z",
  "open_taken_at": "2026-12-06T17:00:08.206Z",
  "thresholds": {
   "big": 10,
@@ -242,11 +246,25 @@
    "reason": null,
    "context": "Aliona Falei 7, 6, 1 · Clara Burel 6, 7, 0 · 3rd Set (games by set)",
    "first_seen": "2026-12-06T17:06:43.821Z",
-   "status": "open",
+   "status": "gone",
    "kalshi": null
   }
  ],
  "alerts": [
+  {
+   "id": "gone:3257463:0:2026-12-06T17:06:43.821Z",
+   "key": "3257463:0",
+   "at": "2026-12-07T04:18:30.023Z",
+   "type": "gone",
+   "tier": "slight",
+   "side": "Clara Burel win",
+   "market": "Moneyline",
+   "now_odds": "-104",
+   "now_chance": 51,
+   "edge": 6,
+   "text": "Edge gone: Clara Burel win (Moneyline) is no longer 4+ points cheaper than open.",
+   "url": "https://polymarket.us/sports/wta/wta-clabur-alifal-2026-12-06"
+  },
   {
    "id": "new_edge:3257463:0:slight",
    "key": "3257463:0",
@@ -263,7 +281,8 @@
   }
  ],
  "alert_seen": [
-  "new_edge:3257463:0:slight"
+  "new_edge:3257463:0:slight",
+  "gone:3257463:0:2026-12-06T17:06:43.821Z"
  ],
  "kalshi_checked": null
 }
