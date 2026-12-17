@@ -3,24 +3,24 @@
   "league": "nhl",
   "query_date": "2026-12-16",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261216&limit=1000",
-  "fetched_at": "2026-12-17T02:53:32.818Z",
+  "fetched_at": "2026-12-17T03:23:52.696Z",
   "events": [
     {
       "id": "401892942",
       "name": "New York Rangers at Philadelphia Flyers",
       "date": "2026-12-17T00:30Z",
       "status": {
-        "clock": 517,
-        "displayClock": "8:37",
+        "clock": 0,
+        "displayClock": "0:00",
         "period": 3,
         "type": {
-          "id": "2",
-          "name": "STATUS_IN_PROGRESS",
-          "state": "in",
-          "completed": false,
-          "description": "In Progress",
-          "detail": "8:37 - 3rd Period",
-          "shortDetail": "8:37 - 3rd"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
       },
       "competitions": [
@@ -28,24 +28,242 @@
           "id": "401892942",
           "date": "2026-12-17T00:30Z",
           "status": {
-            "clock": 517,
-            "displayClock": "8:37",
+            "clock": 0,
+            "displayClock": "0:00",
             "period": 3,
             "type": {
-              "id": "2",
-              "name": "STATUS_IN_PROGRESS",
-              "state": "in",
-              "completed": false,
-              "description": "In Progress",
-              "detail": "8:37 - 3rd Period",
-              "shortDetail": "8:37 - 3rd"
-            }
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
+            },
+            "featuredAthletes": [
+              {
+                "name": "firstStar",
+                "displayName": "First Star",
+                "shortDisplayName": "First Star",
+                "abbreviation": "FS",
+                "playerId": 5173105,
+                "athlete": {
+                  "id": "5173105",
+                  "fullName": "Denver Barkey",
+                  "displayName": "Denver Barkey",
+                  "shortName": "D. Barkey",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/nhl/player/_/id/5173105"
+                    }
+                  ],
+                  "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5173105.png",
+                  "jersey": "86",
+                  "position": "C",
+                  "team": {
+                    "id": "15"
+                  }
+                },
+                "team": {
+                  "id": "15"
+                },
+                "statistics": [
+                  {
+                    "name": "saves",
+                    "abbreviation": "SV",
+                    "displayValue": "0"
+                  },
+                  {
+                    "name": "savePct",
+                    "abbreviation": "SV%",
+                    "displayValue": ".000"
+                  },
+                  {
+                    "name": "plusMinus",
+                    "abbreviation": "+/-",
+                    "displayValue": "1"
+                  },
+                  {
+                    "name": "goals",
+                    "abbreviation": "G",
+                    "displayValue": "1"
+                  },
+                  {
+                    "name": "ytdGoals",
+                    "abbreviation": "YTDG",
+                    "displayValue": "6"
+                  },
+                  {
+                    "name": "assists",
+                    "abbreviation": "A",
+                    "displayValue": "1"
+                  },
+                  {
+                    "name": "points",
+                    "abbreviation": "PTS",
+                    "displayValue": "2"
+                  }
+                ],
+                "projections": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401892942/competitions/401892942/competitors/15/roster/5173105/projections?lang=en&region=us"
+                }
+              },
+              {
+                "name": "secondStar",
+                "displayName": "Second Star",
+                "shortDisplayName": "Second Star",
+                "abbreviation": "SS",
+                "playerId": 4697382,
+                "athlete": {
+                  "id": "4697382",
+                  "fullName": "Alexis Lafreniere",
+                  "displayName": "Alexis Lafreniere",
+                  "shortName": "A. Lafreniere",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/nhl/player/_/id/4697382"
+                    }
+                  ],
+                  "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/4697382.png",
+                  "jersey": "13",
+                  "position": "LW",
+                  "team": {
+                    "id": "13"
+                  }
+                },
+                "team": {
+                  "id": "13"
+                },
+                "statistics": [
+                  {
+                    "name": "saves",
+                    "abbreviation": "SV",
+                    "displayValue": "0"
+                  },
+                  {
+                    "name": "savePct",
+                    "abbreviation": "SV%",
+                    "displayValue": ".000"
+                  },
+                  {
+                    "name": "plusMinus",
+                    "abbreviation": "+/-",
+                    "displayValue": "-1"
+                  },
+                  {
+                    "name": "goals",
+                    "abbreviation": "G",
+                    "displayValue": "2"
+                  },
+                  {
+                    "name": "ytdGoals",
+                    "abbreviation": "YTDG",
+                    "displayValue": "14"
+                  },
+                  {
+                    "name": "assists",
+                    "abbreviation": "A",
+                    "displayValue": "0"
+                  },
+                  {
+                    "name": "points",
+                    "abbreviation": "PTS",
+                    "displayValue": "2"
+                  }
+                ],
+                "projections": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401892942/competitions/401892942/competitors/13/roster/4697382/projections?lang=en&region=us"
+                }
+              },
+              {
+                "name": "thirdStar",
+                "displayName": "Third Star",
+                "shortDisplayName": "Third Star",
+                "abbreviation": "TS",
+                "playerId": 5291941,
+                "athlete": {
+                  "id": "5291941",
+                  "fullName": "Porter Martone",
+                  "displayName": "Porter Martone",
+                  "shortName": "P. Martone",
+                  "links": [
+                    {
+                      "rel": [
+                        "playercard",
+                        "desktop",
+                        "athlete"
+                      ],
+                      "href": "https://www.espn.com/nhl/player/_/id/5291941"
+                    }
+                  ],
+                  "headshot": "https://a.espncdn.com/i/headshots/nhl/players/full/5291941.png",
+                  "jersey": "94",
+                  "position": "RW",
+                  "team": {
+                    "id": "15"
+                  }
+                },
+                "team": {
+                  "id": "15"
+                },
+                "statistics": [
+                  {
+                    "name": "saves",
+                    "abbreviation": "SV",
+                    "displayValue": "0"
+                  },
+                  {
+                    "name": "savePct",
+                    "abbreviation": "SV%",
+                    "displayValue": ".000"
+                  },
+                  {
+                    "name": "plusMinus",
+                    "abbreviation": "+/-",
+                    "displayValue": "1"
+                  },
+                  {
+                    "name": "goals",
+                    "abbreviation": "G",
+                    "displayValue": "0"
+                  },
+                  {
+                    "name": "ytdGoals",
+                    "abbreviation": "YTDG",
+                    "displayValue": "4"
+                  },
+                  {
+                    "name": "assists",
+                    "abbreviation": "A",
+                    "displayValue": "1"
+                  },
+                  {
+                    "name": "points",
+                    "abbreviation": "PTS",
+                    "displayValue": "1"
+                  }
+                ],
+                "projections": {
+                  "$ref": "http://sports.core.api.espn.pvt/v2/sports/hockey/leagues/nhl/events/401892942/competitions/401892942/competitors/15/roster/5291941/projections?lang=en&region=us"
+                }
+              }
+            ]
           },
           "competitors": [
             {
               "id": "15",
               "homeAway": "home",
-              "score": "3",
+              "score": "4",
               "linescores": [
                 {
                   "value": 2,
@@ -58,8 +276,8 @@
                   "period": 2
                 },
                 {
-                  "value": 0,
-                  "displayValue": "0",
+                  "value": 1,
+                  "displayValue": "1",
                   "period": 3
                 }
               ],
@@ -75,7 +293,7 @@
             {
               "id": "13",
               "homeAway": "away",
-              "score": "1",
+              "score": "2",
               "linescores": [
                 {
                   "value": 0,
@@ -88,8 +306,8 @@
                   "period": 2
                 },
                 {
-                  "value": 1,
-                  "displayValue": "1",
+                  "value": 2,
+                  "displayValue": "2",
                   "period": 3
                 }
               ],
@@ -134,7 +352,7 @@
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261216&limit=1000",
-      "fetched_at": "2026-12-17T02:53:32.818Z",
+      "fetched_at": "2026-12-17T03:23:52.696Z",
       "details_source_url": null,
       "details_checked_at": null,
       "details_available": false
@@ -144,17 +362,17 @@
       "name": "New York Islanders at Colorado Avalanche",
       "date": "2026-12-17T02:00Z",
       "status": {
-        "clock": 0,
-        "displayClock": "0:00",
-        "period": 1,
+        "clock": 569,
+        "displayClock": "9:29",
+        "period": 2,
         "type": {
-          "id": "22",
-          "name": "STATUS_END_PERIOD",
+          "id": "2",
+          "name": "STATUS_IN_PROGRESS",
           "state": "in",
           "completed": false,
-          "description": "End of Period",
-          "detail": "End of 1st Period",
-          "shortDetail": "End of 1st"
+          "description": "In Progress",
+          "detail": "9:29 - 2nd Period",
+          "shortDetail": "9:29 - 2nd"
         }
       },
       "competitions": [
@@ -162,29 +380,34 @@
           "id": "401892943",
           "date": "2026-12-17T02:00Z",
           "status": {
-            "clock": 0,
-            "displayClock": "0:00",
-            "period": 1,
+            "clock": 569,
+            "displayClock": "9:29",
+            "period": 2,
             "type": {
-              "id": "22",
-              "name": "STATUS_END_PERIOD",
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
               "state": "in",
               "completed": false,
-              "description": "End of Period",
-              "detail": "End of 1st Period",
-              "shortDetail": "End of 1st"
+              "description": "In Progress",
+              "detail": "9:29 - 2nd Period",
+              "shortDetail": "9:29 - 2nd"
             }
           },
           "competitors": [
             {
               "id": "17",
               "homeAway": "home",
-              "score": "1",
+              "score": "2",
               "linescores": [
                 {
                   "value": 1,
                   "displayValue": "1",
                   "period": 1
+                },
+                {
+                  "value": 1,
+                  "displayValue": "1",
+                  "period": 2
                 }
               ],
               "team": {
@@ -205,6 +428,11 @@
                   "value": 1,
                   "displayValue": "1",
                   "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
                 }
               ],
               "team": {
@@ -248,7 +476,7 @@
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261216&limit=1000",
-      "fetched_at": "2026-12-17T02:53:32.818Z",
+      "fetched_at": "2026-12-17T03:23:52.696Z",
       "details_source_url": null,
       "details_checked_at": null,
       "details_available": false
@@ -258,17 +486,17 @@
       "name": "Vancouver Canucks at Anaheim Ducks",
       "date": "2026-12-17T02:00Z",
       "status": {
-        "clock": 31,
-        "displayClock": "0:31",
-        "period": 1,
+        "clock": 809,
+        "displayClock": "13:29",
+        "period": 2,
         "type": {
           "id": "2",
           "name": "STATUS_IN_PROGRESS",
           "state": "in",
           "completed": false,
           "description": "In Progress",
-          "detail": "0:31 - 1st Period",
-          "shortDetail": "0:31 - 1st"
+          "detail": "13:29 - 2nd Period",
+          "shortDetail": "13:29 - 2nd"
         }
       },
       "competitions": [
@@ -276,29 +504,34 @@
           "id": "401892944",
           "date": "2026-12-17T02:00Z",
           "status": {
-            "clock": 31,
-            "displayClock": "0:31",
-            "period": 1,
+            "clock": 809,
+            "displayClock": "13:29",
+            "period": 2,
             "type": {
               "id": "2",
               "name": "STATUS_IN_PROGRESS",
               "state": "in",
               "completed": false,
               "description": "In Progress",
-              "detail": "0:31 - 1st Period",
-              "shortDetail": "0:31 - 1st"
+              "detail": "13:29 - 2nd Period",
+              "shortDetail": "13:29 - 2nd"
             }
           },
           "competitors": [
             {
               "id": "25",
               "homeAway": "home",
-              "score": "1",
+              "score": "2",
               "linescores": [
                 {
                   "value": 1,
                   "displayValue": "1",
                   "period": 1
+                },
+                {
+                  "value": 1,
+                  "displayValue": "1",
+                  "period": 2
                 }
               ],
               "team": {
@@ -319,6 +552,11 @@
                   "value": 1,
                   "displayValue": "1",
                   "period": 1
+                },
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 2
                 }
               ],
               "team": {
@@ -362,7 +600,7 @@
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261216&limit=1000",
-      "fetched_at": "2026-12-17T02:53:32.818Z",
+      "fetched_at": "2026-12-17T03:23:52.696Z",
       "details_source_url": null,
       "details_checked_at": null,
       "details_available": false
@@ -372,17 +610,17 @@
       "name": "San Jose Sharks at Vegas Golden Knights",
       "date": "2026-12-17T03:00Z",
       "status": {
-        "clock": 0,
-        "displayClock": "0:00",
-        "period": 0,
+        "clock": 955,
+        "displayClock": "15:55",
+        "period": 1,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "2",
+          "name": "STATUS_IN_PROGRESS",
+          "state": "in",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Wed, December 16th at 10:00 PM EST",
-          "shortDetail": "12/16 - 10:00 PM EST"
+          "description": "In Progress",
+          "detail": "15:55 - 1st Period",
+          "shortDetail": "15:55 - 1st"
         }
       },
       "competitions": [
@@ -390,24 +628,31 @@
           "id": "401892945",
           "date": "2026-12-17T03:00Z",
           "status": {
-            "clock": 0,
-            "displayClock": "0:00",
-            "period": 0,
+            "clock": 955,
+            "displayClock": "15:55",
+            "period": 1,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Wed, December 16th at 10:00 PM EST",
-              "shortDetail": "12/16 - 10:00 PM EST"
+              "description": "In Progress",
+              "detail": "15:55 - 1st Period",
+              "shortDetail": "15:55 - 1st"
             }
           },
           "competitors": [
             {
               "id": "37",
               "homeAway": "home",
-              "score": "0",
+              "score": "1",
+              "linescores": [
+                {
+                  "value": 1,
+                  "displayValue": "1",
+                  "period": 1
+                }
+              ],
               "team": {
                 "id": "37",
                 "abbreviation": "VGK",
@@ -421,6 +666,13 @@
               "id": "18",
               "homeAway": "away",
               "score": "0",
+              "linescores": [
+                {
+                  "value": 0,
+                  "displayValue": "0",
+                  "period": 1
+                }
+              ],
               "team": {
                 "id": "18",
                 "abbreviation": "SJ",
@@ -453,14 +705,7 @@
           "confirmed": false
         }
       ],
-      "book_lines": [
-        {
-          "provider": "Draft Kings",
-          "details": "VGK -250",
-          "spread": -1.5,
-          "total": 6.5
-        }
-      ],
+      "book_lines": [],
       "coverage": {
         "injuries": "unavailable",
         "starters": "unverified",
@@ -469,7 +714,7 @@
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?dates=20261216&limit=1000",
-      "fetched_at": "2026-12-17T02:53:32.818Z",
+      "fetched_at": "2026-12-17T03:23:52.696Z",
       "details_source_url": null,
       "details_checked_at": null,
       "details_available": false
