@@ -3,40 +3,45 @@
   "league": "epl",
   "query_date": "2026-12-27",
   "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=1000",
-  "fetched_at": "2026-12-26T07:02:13.974Z",
+  "fetched_at": "2026-12-27T15:07:36.750Z",
   "events": [
     {
       "id": "401878736",
       "name": "Chelsea at Coventry City",
       "date": "2026-12-27T14:00Z",
       "status": {
-        "clock": 0,
-        "displayClock": "0'",
+        "clock": 3000,
+        "displayClock": "50'",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "26",
+          "name": "STATUS_SECOND_HALF",
+          "state": "in",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 27th at 9:00 AM EST",
-          "shortDetail": "Scheduled"
+          "description": "Second Half",
+          "detail": "50'",
+          "shortDetail": "50'"
         }
+      },
+      "boxscore": {
+        "players": []
       },
       "competitions": [
         {
           "id": "401878736",
           "date": "2026-12-27T14:00Z",
           "status": {
-            "clock": 0,
-            "displayClock": "0'",
+            "clock": 3000,
+            "displayClock": "50'",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "26",
+              "name": "STATUS_SECOND_HALF",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 27th at 9:00 AM EST",
-              "shortDetail": "Scheduled"
+              "description": "Second Half",
+              "detail": "50'",
+              "shortDetail": "50'"
             }
           },
           "wasSuspended": false,
@@ -57,7 +62,7 @@
             {
               "id": "363",
               "homeAway": "away",
-              "score": "0",
+              "score": "1",
               "team": {
                 "id": "363",
                 "abbreviation": "CHE",
@@ -72,29 +77,184 @@
       ],
       "player_usage": [],
       "injuries": [],
-      "starters": [],
+      "starters": [
+        {
+          "player": "Carl Rushworth",
+          "athlete_id": "307069",
+          "team": "COV",
+          "position": "G",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Bobby Thomas",
+          "athlete_id": "303931",
+          "team": "COV",
+          "position": "CD",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Ethan Pinnock",
+          "athlete_id": "241093",
+          "team": "COV",
+          "position": "CD-L",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Aurèle Amenda",
+          "athlete_id": "319404",
+          "team": "COV",
+          "position": "CD-R",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Gustavo Hamer",
+          "athlete_id": "236912",
+          "team": "COV",
+          "position": "CM-L",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Victor Torp",
+          "athlete_id": "256015",
+          "team": "COV",
+          "position": "CM-R",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Stephen Mfuni",
+          "athlete_id": "374220",
+          "team": "COV",
+          "position": "LM",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Milan van Ewijk",
+          "athlete_id": "281139",
+          "team": "COV",
+          "position": "RM",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Sidiki Cherif",
+          "athlete_id": "366817",
+          "team": "COV",
+          "position": "F",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Yann Gboho",
+          "athlete_id": "277383",
+          "team": "COV",
+          "position": "CF-L",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Tatsuhiro Sakamoto",
+          "athlete_id": "302002",
+          "team": "COV",
+          "position": "CF-R",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Emiliano Martínez",
+          "athlete_id": "158626",
+          "team": "CHE",
+          "position": "G",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Maxence Lacroix",
+          "athlete_id": "265918",
+          "team": "CHE",
+          "position": "CD-L",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Josh Acheampong",
+          "athlete_id": "368317",
+          "team": "CHE",
+          "position": "CD-R",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Pep Chavarría",
+          "athlete_id": "300331",
+          "team": "CHE",
+          "position": "LB",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Malo Gusto",
+          "athlete_id": "308947",
+          "team": "CHE",
+          "position": "RB",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Morgan Rogers",
+          "athlete_id": "265653",
+          "team": "CHE",
+          "position": "AM",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Moisés Caicedo",
+          "athlete_id": "289877",
+          "team": "CHE",
+          "position": "LM",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Jordan Henderson",
+          "athlete_id": "127262",
+          "team": "CHE",
+          "position": "RM",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "João Pedro",
+          "athlete_id": "284960",
+          "team": "CHE",
+          "position": "F",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Pedro Neto",
+          "athlete_id": "256115",
+          "team": "CHE",
+          "position": "AM-L",
+          "evidence": "rosters.roster.starter=true"
+        },
+        {
+          "player": "Cole Palmer",
+          "athlete_id": "296395",
+          "team": "CHE",
+          "position": "AM-R",
+          "evidence": "rosters.roster.starter=true"
+        }
+      ],
       "starting_goalies": [],
       "probables": [],
       "book_lines": [
         {
           "provider": "DraftKings",
-          "details": "CHE -155",
+          "details": "CHE -175",
           "spread": null,
           "total": 2.5
         }
       ],
       "coverage": {
         "injuries": "unavailable",
-        "starters": "unverified",
+        "starters": "explicit_starter_flags",
         "goalies": "unverified",
         "hockey_lines": "unavailable",
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=1000",
-      "fetched_at": "2026-12-26T07:02:13.974Z",
-      "details_source_url": null,
-      "details_checked_at": null,
-      "details_available": false
+      "fetched_at": "2026-12-27T15:07:36.750Z",
+      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878736",
+      "details_checked_at": "2026-12-27T15:07:36.750Z",
+      "details_available": true
     },
     {
       "id": "401879195",
@@ -112,6 +272,9 @@
           "detail": "Sun, December 27th at 11:30 AM EST",
           "shortDetail": "Scheduled"
         }
+      },
+      "boxscore": {
+        "players": []
       },
       "competitions": [
         {
@@ -182,10 +345,10 @@
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=1000",
-      "fetched_at": "2026-12-26T07:02:13.974Z",
-      "details_source_url": null,
-      "details_checked_at": null,
-      "details_available": false
+      "fetched_at": "2026-12-27T15:07:36.750Z",
+      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879195",
+      "details_checked_at": "2026-12-27T15:07:36.750Z",
+      "details_available": true
     },
     {
       "id": "401878735",
@@ -203,6 +366,9 @@
           "detail": "Sun, December 27th at 2:00 PM EST",
           "shortDetail": "Scheduled"
         }
+      },
+      "boxscore": {
+        "players": []
       },
       "competitions": [
         {
@@ -260,7 +426,7 @@
       "book_lines": [
         {
           "provider": "DraftKings",
-          "details": "ARS -240",
+          "details": "ARS -255",
           "spread": null,
           "total": 2.5
         }
@@ -273,10 +439,10 @@
         "note": "No inferred starters, depth-chart promotions, probable-to-confirmed conversions or hockey line combinations. Tennis/golf do not have team starting lineups."
       },
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261227&limit=1000",
-      "fetched_at": "2026-12-26T07:02:13.974Z",
-      "details_source_url": null,
-      "details_checked_at": null,
-      "details_available": false
+      "fetched_at": "2026-12-27T15:07:36.750Z",
+      "details_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878735",
+      "details_checked_at": "2026-12-27T15:07:36.750Z",
+      "details_available": true
     }
   ]
 }
